@@ -1,0 +1,44 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+
+# Runtime state
+data/sent_state.json
+data/nbu_usd_last.json
+data/sent_state.fake.json
+data/intro_sent.json
+data/manual_now_send.json
+data/promo_pc_file_id.txt
+data/test_sent_state.json
+data/*.lock
+
+# Tests / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Temp
+_sample_*.html
+_analyze_*.py
